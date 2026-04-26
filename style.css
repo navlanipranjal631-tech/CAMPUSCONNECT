@@ -1,0 +1,64 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #111;
+  color: white;
+}
+
+/* TOP BAR */
+.topbar {
+  padding: 15px;
+  text-align: center;
+  background: black;
+  font-weight: bold;
+}
+
+/* VIEWS */
+.view {
+  display: none;
+  padding: 20px;
+}
+
+.view.active {
+  display: block;
+}
+
+/* CARD */
+.card {
+  background: #222;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* NAV */
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  display: flex;
+  background: black;
+}
+
+.nav-btn {
+  flex: 1;
+  padding: 15px;
+  border: none;
+  background: black;
+  color: white;
+}
+
+.nav-btn.active {
+  background: #333;
+}
+
+/* GITHUB BUTTON */
+#connectGithubBtn {
+  margin-top: 20px;
+  padding: 15px;
+  width: 100%;
+  background: red;   /* FORCE visible */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+}
